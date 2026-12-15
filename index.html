@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>江戸川区のエアコンクリーニング・ハウスクリーニング｜クリーンハーツ</title>
+<title>江戸川区・江東区・中央区のエアコンクリーニング・ハウスクリーニング｜クリーンハーツ</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="google-site-verification" content="oCXo-QTsn4hcY4oXumTXMtSm_omyd44V-QtFyjQh2cM">
-<meta name="description" content="東京都江戸川区のエアコンクリーニング・ハウスクリーニング。クリーニング歴10年。東京全域・千葉近郊に対応。分解洗浄で内部のカビ・ホコリまで徹底除去。営業時間8:00〜20:00（火曜定休）。">
+<meta name="description" content="東京都江戸川区から江東区・中央区へも出張。エアコンクリーニングは一般壁掛け1台9,980円、2台17,960円（税込）。お掃除機能付きや天井埋め込み式も分解洗浄します。土日のご予約やハウスクリーニングのご相談はLINE・電話で。">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="クリーンハーツ">
-<meta property="og:title" content="クリーンハーツ｜江戸川区のエアコンクリーニング">
-<meta property="og:description" content="クリーニング歴10年。エアコン内部のカビ・ホコリを分解高圧洗浄。東京全域・千葉近郊に出張。2台目以降は1台2,000円引き。">
+<meta property="og:title" content="江戸川区・江東区・中央区のエアコンクリーニング｜クリーンハーツ">
+<meta property="og:description" content="一般壁掛け1台9,980円、2台17,960円（税込）。クリーニング歴10年の代表が訪問し、エアコン内部のカビやホコリを分解高圧洗浄で洗い流します。">
 <meta property="og:image" content="https://cleanhearts.jp/ogp.jpg">
 <meta property="og:url" content="https://cleanhearts.jp/">
 <meta name="twitter:card" content="summary_large_image">
@@ -55,7 +56,7 @@ gtag('config','G-PG9F8SWY12');
   --aqua:#4cc3f0;--aqua-deep:#8fd9f5;--sun:#ffc54d;--sun-ink:#2a1c00;--card:#12293a;--shadow:0 10px 30px rgba(0,0,0,.35);color-scheme:dark}
 
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:calc(86px + env(safe-area-inset-top,0px))}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.85;letter-spacing:.02em}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
@@ -91,9 +92,32 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 @keyframes linepulse{0%,100%{box-shadow:0 4px 0 var(--line-green-dk),0 0 0 0 color-mix(in srgb,var(--line-green) 55%,transparent)}50%{box-shadow:0 4px 0 var(--line-green-dk),0 0 0 8px transparent}}
 .hdr .wrap{max-width:1320px}
 .nav a,.hdr-tel,.logo b,.logo small{white-space:nowrap}
-.nav{gap:18px;font-size:.88rem}
+.nav{gap:13px;font-size:.85rem}
 @media (max-width:1300px){.nav{display:none}}
 @media (max-width:560px){.hdr-tel{display:none}.logo b{font-size:1rem}.logo small{display:none}.logo svg{width:32px;height:32px}.hdr .wrap{gap:10px}.hdr-line{padding:7px 14px 7px 11px;font-size:.85rem}.hdr-line small{display:none}}
+
+.hdr-line .short-label{display:none}
+@media (max-width:680px){.hdr-tel{display:none}}
+@media (max-width:420px){
+  .hdr .wrap{gap:8px;padding-inline:12px}
+  .logo{gap:6px}
+  .logo b{font-size:.95rem}
+  .hdr-line{padding:10px 12px;gap:5px}
+  .hdr-line .hl-txt{display:none}
+  .hdr-line .short-label{display:inline}
+}
+@media (max-width:360px){.callbar .btn{font-size:.95rem;padding-inline:10px;gap:6px}}
+
+/* service areas */
+#area{padding-block:clamp(40px,5vw,68px);border-bottom:1px solid var(--line)}
+#area .sec-head{margin-bottom:24px}
+.area-guides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.area-guide{display:flex;flex-direction:column;gap:12px;background:var(--ice);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,32px)}
+.area-guide h3{font-size:clamp(1.1rem,2.2vw,1.45rem);font-weight:900}
+.area-guide p{color:var(--ink-soft);font-size:.95rem}
+.area-guide a{color:var(--aqua-deep);font-weight:700;text-underline-offset:.25em;margin-top:auto;padding-block:6px}
+.area-guide a::after{content:" ›"}
+@media (max-width:760px){.area-guides{grid-template-columns:1fr;gap:14px}}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:700;text-decoration:none;font-family:var(--f-display);font-size:1.05rem;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s}
@@ -125,7 +149,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .hero .tag{display:flex;gap:8px;flex-wrap:wrap;animation:fadeup .7s .1s both}
 .hero .tag span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 16px;font-size:.88rem;font-weight:700;color:var(--aqua-deep);box-shadow:0 4px 14px rgba(16,50,74,.06)}
 .hero h1{font-size:clamp(3rem,7vw,6.6rem);font-weight:900;line-height:1.08;letter-spacing:-.01em;margin:0}
-.hero h1 .kw{display:block;font-size:clamp(1rem,1.5vw,1.25rem);font-weight:700;line-height:1.4;letter-spacing:.06em;color:var(--aqua-deep);margin-bottom:.7em;animation:fadeup .7s .15s both}
+.hero h1 .kw{display:block;word-break:keep-all;font-size:clamp(1rem,1.5vw,1.25rem);font-weight:700;line-height:1.4;letter-spacing:.06em;color:var(--aqua-deep);margin-bottom:.7em;animation:fadeup .7s .15s both}
+.hero h1 .kw span{display:inline-block}
 .hero h1 .ln{display:block;white-space:nowrap}
 .hero h1 .ch{display:inline-block;animation:rise .7s cubic-bezier(.2,.9,.25,1.25) both}
 .hero h1 .kirei{position:relative;color:var(--aqua);display:inline-block}
@@ -173,7 +198,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
   .hero-name{right:auto;left:16px;bottom:auto;top:16px;font-size:1rem;padding:8px 14px}
   .hero-badge span{font-size:.72rem}
   .rot{font-size:1.12rem}
-  .hero .cta .btn{width:100%}
+  .hero .cta .btn{width:100%;padding-inline:12px}
 }
 .exp{display:grid;grid-template-columns:auto auto 1fr;align-items:baseline;column-gap:6px;background:var(--sun);color:var(--sun-ink);border-radius:16px;padding:14px 22px;font-family:var(--f-display);font-weight:900}
 .exp-l{font-size:1rem;grid-column:1/-1}
@@ -241,8 +266,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .plan .yen small{font-size:.9rem;color:var(--ink-soft);font-weight:500}
 .plan p{font-size:.9rem;color:var(--ink-soft)}
 .opt{background:var(--card);border-radius:16px;border:1px solid var(--line);overflow-x:auto}
-.opt table{width:100%;border-collapse:collapse;min-width:420px}
+.opt table{width:100%;border-collapse:collapse}
 .opt th,.opt td{padding:14px 20px;border-bottom:1px solid var(--line);text-align:left}
+@media(max-width:540px){
+  .opt th,.opt td{padding:12px 6px;font-size:.875rem;overflow-wrap:anywhere}
+  .opt th:last-child,.opt td:last-child{white-space:nowrap;text-align:right}
+}
 .opt tr:last-child td{border-bottom:0}
 .opt th{font-size:.82rem;color:var(--ink-soft);font-weight:500;background:var(--ice)}
 .opt td:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -343,8 +372,8 @@ footer{padding-block:44px 28px;font-size:.85rem;color:var(--ink-soft);background
   footer{padding-bottom:110px}
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HVACBusiness","@id":"https://cleanhearts.jp/#business","name":"クリーンハーツ","alternateName":"Clean Hearts","url":"https://cleanhearts.jp/","description":"東京都江戸川区のエアコンクリーニング・ハウスクリーニング。クリーニング歴10年の代表が、分解・高圧洗浄でエアコン内部のカビ・ホコリまで除去します。東京全域・千葉近郊に出張。","image":["https://cleanhearts.jp/ogp.jpg","https://cleanhearts.jp/ohara.jpg"],"telephone":"+81-80-3426-9909","email":"cleanhearts.3150@gmail.com","address":{"@type":"PostalAddress","postalCode":"132-0025","addressRegion":"東京都","addressLocality":"江戸川区","streetAddress":"松江4丁目6-14","addressCountry":"JP"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"20:00"}],"areaServed":[{"@type":"AdministrativeArea","name":"東京都"},{"@type":"AdministrativeArea","name":"千葉県"}],"hasMap":"https://maps.google.com/?cid=3265727810237493858","priceRange":"¥9,980〜","currenciesAccepted":"JPY","founder":{"@type":"Person","name":"大原 真之介","jobTitle":"代表"},"foundingDate":"2020","hasOfferCatalog":{"@type":"OfferCatalog","name":"エアコンクリーニング・ハウスクリーニング料金","itemListElement":[{"@type":"Offer","price":"9980","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"壁掛けエアコンクリーニング（一般）"}},{"@type":"Offer","price":"18700","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"壁掛けエアコンクリーニング（お掃除機能付きなど）"}},{"@type":"Offer","price":"20900","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"天井埋め込み式エアコンクリーニング（小型）"}},{"@type":"Offer","price":"26400","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"天井埋め込み式エアコンクリーニング（大型）"}},{"@type":"Offer","price":"3300","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"室外機クリーニング"}},{"@type":"Offer","price":"2750","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"防カビ抗菌コート"}},{"@type":"Offer","price":"15400","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"浴室クリーニング"}},{"@type":"Offer","price":"15400","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"レンジフードクリーニング"}},{"@type":"Offer","price":"16500","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"キッチンクリーニング"}}]}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"どのくらいの頻度でクリーニングすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"ご家庭では1〜2年に1回が目安です。使用時間が長いお部屋やペットのいるご家庭では、年1回をおすすめしています。"}},{"@type":"Question","name":"作業中、家にいる必要はありますか？","acceptedAnswer":{"@type":"Answer","text":"作業開始時と完了時の確認のため、ご在宅をお願いしています。作業中は普段どおりお過ごしください。"}},{"@type":"Question","name":"準備しておくことはありますか？","acceptedAnswer":{"@type":"Answer","text":"エアコンの下に作業スペース（幅1.5mほど）を空けていただけると助かります。大きな家具の移動が必要な場合はご相談ください。"}},{"@type":"Question","name":"古いエアコンでもお願いできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対応できます。製造から10年以上経つ機種は部品が劣化している場合があるため、事前に状態をご説明してから作業します。"}},{"@type":"Question","name":"対応エリアはどこですか？","acceptedAnswer":{"@type":"Answer","text":"東京都内全域と、千葉県の近郊エリアへお伺いしています。それ以外の地域も、お電話またはメールでご相談ください。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HVACBusiness","@id":"https://cleanhearts.jp/#business","name":"クリーンハーツ","alternateName":"Clean Hearts","url":"https://cleanhearts.jp/","description":"東京都江戸川区を拠点に江東区・中央区を含む都内全域と千葉県近郊へ出張。エアコンの分解高圧洗浄とハウスクリーニングを承ります。","image":["https://cleanhearts.jp/ogp.jpg","https://cleanhearts.jp/ohara.jpg"],"telephone":"+81-80-3426-9909","email":"cleanhearts.3150@gmail.com","address":{"@type":"PostalAddress","postalCode":"132-0025","addressRegion":"東京都","addressLocality":"江戸川区","streetAddress":"松江4丁目6-14","addressCountry":"JP"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"20:00"}],"areaServed":[{"@type":"AdministrativeArea","name":"東京都江戸川区"},{"@type":"AdministrativeArea","name":"東京都江東区"},{"@type":"AdministrativeArea","name":"東京都中央区"},{"@type":"AdministrativeArea","name":"東京都"},"千葉県近郊"],"hasMap":"https://maps.google.com/?cid=3265727810237493858","priceRange":"¥9,980〜","currenciesAccepted":"JPY","founder":{"@type":"Person","name":"大原 真之介","jobTitle":"代表"},"foundingDate":"2020","hasOfferCatalog":{"@type":"OfferCatalog","name":"エアコンクリーニング・ハウスクリーニング料金","itemListElement":[{"@type":"Offer","price":"9980","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"壁掛けエアコンクリーニング（一般）"}},{"@type":"Offer","price":"18700","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"壁掛けエアコンクリーニング（お掃除機能付きなど）"}},{"@type":"Offer","price":"20900","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"天井埋め込み式エアコンクリーニング（小型）"}},{"@type":"Offer","price":"26400","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"天井埋め込み式エアコンクリーニング（大型）"}},{"@type":"Offer","price":"3300","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"室外機クリーニング"}},{"@type":"Offer","price":"2750","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"防カビ抗菌コート"}},{"@type":"Offer","price":"15400","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"浴室クリーニング"}},{"@type":"Offer","price":"15400","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"レンジフードクリーニング"}},{"@type":"Offer","price":"16500","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"キッチンクリーニング"}}]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"どのくらいの頻度でクリーニングすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"ご家庭では1〜2年に1回が目安です。使用時間が長いお部屋やペットのいるご家庭では、年1回をおすすめしています。"}},{"@type":"Question","name":"作業中、家にいる必要はありますか？","acceptedAnswer":{"@type":"Answer","text":"作業開始時と完了時の確認のため、ご在宅をお願いしています。作業中は普段どおりお過ごしください。"}},{"@type":"Question","name":"準備しておくことはありますか？","acceptedAnswer":{"@type":"Answer","text":"エアコンの下に作業スペース（幅1.5mほど）を空けていただけると助かります。大きな家具の移動が必要な場合はご相談ください。"}},{"@type":"Question","name":"古いエアコンでもお願いできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対応できます。製造から10年以上経つ機種は部品が劣化している場合があるため、事前に状態をご説明してから作業します。"}},{"@type":"Question","name":"対応エリアはどこですか？","acceptedAnswer":{"@type":"Answer","text":"江戸川区を拠点に、江東区・中央区を含む東京都内全域と千葉県近郊へ伺います。訪問先の区市町村とエアコンの台数、希望日をLINE・電話・メールでお知らせください。"}}]}</script>
 </head>
 <body>
 
@@ -352,14 +381,14 @@ footer{padding-block:44px 28px;font-size:.85rem;color:var(--ink-soft);background
   <div class="wrap">
     <a class="logo" href="#top" aria-label="クリーンハーツ トップへ">
       <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="var(--aqua)"/><path d="M46 20 A17 17 0 1 0 46 44" fill="none" stroke="var(--bg)" stroke-width="7" stroke-linecap="round"/><path d="M45 39.5 C 41 36.5 38.5 34 38.5 31 C 38.5 29 40 27.5 42 27.5 C 43.3 27.5 44.4 28.3 45 29.3 C 45.6 28.3 46.7 27.5 48 27.5 C 50 27.5 51.5 29 51.5 31 C 51.5 34 49 36.5 45 39.5Z" fill="var(--sun)"/></svg>
-      <span><b>クリーンハーツ</b><small>エアコンクリーニング｜江戸川区</small></span>
+      <span><b>クリーンハーツ</b><small>エアコンクリーニング｜東京</small></span>
     </a>
     <nav class="nav" aria-label="ページ内メニュー">
-      <a href="#reason">選ばれる理由</a><a href="#price">料金</a><a href="#greeting">代表プロフィール</a><a href="#flow">作業の流れ</a><a href="#faq">よくある質問</a><a href="#company">店舗情報</a>
+      <a href="#area">対応エリア</a><a href="#reason">選ばれる理由</a><a href="#price">料金</a><a href="#greeting">代表プロフィール</a><a href="#flow">作業の流れ</a><a href="#faq">よくある質問</a><a href="#company">店舗情報</a>
     </nav>
     <div class="hdr-actions">
       <a class="hdr-tel" href="tel:08034269909"><span>8:00〜20:00（火曜定休）</span><b>080-3426-9909</b></a>
-      <a class="hdr-line" href="https://lin.ee/NAgea9R" target="_blank" rel="noopener" aria-label="お問い合わせはこちら（LINEで友だち追加）"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-5.9c1.5-1.6 2-3.2 2-4.9C22 6.6 17.5 3 12 3z"/></svg><span class="hl-txt"><small>LINEで友だち追加</small>お問い合わせはこちら</span></a>
+      <a class="hdr-line" href="https://lin.ee/NAgea9R" target="_blank" rel="noopener" aria-label="お問い合わせはこちら（LINEで相談）"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-5.9c1.5-1.6 2-3.2 2-4.9C22 6.6 17.5 3 12 3z"/></svg><span class="hl-txt"><small>LINEで友だち追加</small>お問い合わせはこちら</span><span class="short-label">LINEで相談</span></a>
     </div>
   </div>
 </header>
@@ -379,13 +408,13 @@ footer{padding-block:44px 28px;font-size:.85rem;color:var(--ink-soft);background
       <div class="hero-inner">
         <div class="hero-txt">
           <div class="tag"><span>東京全域・千葉近郊に出張</span><span>エアコン・ハウスクリーニング</span></div>
-          <h1 aria-label="江戸川区のエアコンクリーニング　その風、ほんとうにきれい？"><span class="kw">江戸川区のエアコンクリーニング</span><span class="ln" aria-hidden="true"><span class="ch" style="animation-delay:0.20s">そ</span><span class="ch" style="animation-delay:0.26s">の</span><span class="ch" style="animation-delay:0.32s">風</span><span class="ch" style="animation-delay:0.38s">、</span></span><span class="ln" aria-hidden="true"><span class="ch" style="animation-delay:0.50s">ほ</span><span class="ch" style="animation-delay:0.56s">ん</span><span class="ch" style="animation-delay:0.62s">と</span><span class="ch" style="animation-delay:0.68s">う</span><span class="ch" style="animation-delay:0.74s">に</span></span><span class="ln" aria-hidden="true"><span class="kirei"><span class="ch" style="animation-delay:0.85s">き</span><span class="ch" style="animation-delay:0.93s">れ</span><span class="ch" style="animation-delay:1.01s">い</span></span><span class="q">？</span></span></h1>
+          <h1 aria-label="江戸川区・江東区・中央区のエアコンクリーニング　その風、ほんとうにきれい？"><span class="kw"><span>江戸川区・江東区・中央区の</span><span>エアコンクリーニング</span></span><span class="ln" aria-hidden="true"><span class="ch" style="animation-delay:0.20s">そ</span><span class="ch" style="animation-delay:0.26s">の</span><span class="ch" style="animation-delay:0.32s">風</span><span class="ch" style="animation-delay:0.38s">、</span></span><span class="ln" aria-hidden="true"><span class="ch" style="animation-delay:0.50s">ほ</span><span class="ch" style="animation-delay:0.56s">ん</span><span class="ch" style="animation-delay:0.62s">と</span><span class="ch" style="animation-delay:0.68s">う</span><span class="ch" style="animation-delay:0.74s">に</span></span><span class="ln" aria-hidden="true"><span class="kirei"><span class="ch" style="animation-delay:0.85s">き</span><span class="ch" style="animation-delay:0.93s">れ</span><span class="ch" style="animation-delay:1.01s">い</span></span><span class="q">？</span></span></h1>
           <p class="rot"><span class="rot-box" aria-hidden="true"><span class="rot-list"><span>エアコン</span><span>キッチン</span><span>お風呂</span><span>空室</span><span>エアコン</span></span></span><span>の汚れ、まるごと洗い流します。</span></p>
-          <p class="lead">フィルター掃除では届かない内部のカビ・ホコリまで、分解して高圧洗浄。クリーニング歴10年の代表が、ご自宅まで直接うかがいます。</p>
+          <p class="lead">クリーニング歴10年の代表がご自宅に伺い、エアコン内部のカビやホコリを分解高圧洗浄で洗い流します。一般の壁掛けは<strong>1台9,980円、2台17,960円</strong>（税込）です。</p>
           <div class="cta">
             <a class="btn btn-lineapp" href="https://lin.ee/NAgea9R" target="_blank" rel="noopener">
               <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-5.9c1.5-1.6 2-3.2 2-4.9C22 6.6 17.5 3 12 3z"/></svg>
-              <span class="bl-txt"><small>LINEで友だち追加</small>お問い合わせはこちら</span>
+              <span class="bl-txt"><small>LINEで友だち追加</small>料金・空き日を相談する</span>
             </a>
             <a class="btn btn-line" href="#price">料金を見る</a>
           </div>
@@ -394,6 +423,28 @@ footer{padding-block:44px 28px;font-size:.85rem;color:var(--ink-soft);background
       </div>
     </div>
     <div class="ticker" aria-label="エアコンクリーニング、クリーニング歴10年、2台目以降1台2,000円引き、ハウスクリーニング、空室清掃、東京全域・千葉近郊に出張"><div class="ticker-track" aria-hidden="true"><span>エアコンクリーニング</span><span>クリーニング歴10年</span><span>2台目以降 1台2,000円引き</span><span>ハウスクリーニング</span><span>空室清掃</span><span>東京全域・千葉近郊に出張</span><span>受付 8:00〜20:00（火曜定休）</span><span>エアコンクリーニング</span><span>クリーニング歴10年</span><span>2台目以降 1台2,000円引き</span><span>ハウスクリーニング</span><span>空室清掃</span><span>東京全域・千葉近郊に出張</span><span>受付 8:00〜20:00（火曜定休）</span></div></div>
+  </section>
+
+  <section id="area" aria-labelledby="area-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Service Area</span>
+        <h2 id="area-title">エアコンクリーニングの対応エリア</h2>
+        <p>江戸川区松江を拠点に、江東区・中央区をはじめ東京都内全域と千葉県近郊へ出張します。土日のご予約も承ります。</p>
+      </div>
+      <div class="area-guides">
+        <article class="area-guide">
+          <h3>江東区のエアコンクリーニング</h3>
+          <p>豊洲・亀戸・東陽町などで、リビングと寝室のエアコンをまとめて掃除したい方へ。お掃除機能付きと一般の壁掛けを組み合わせても、2台目以降は1台につき2,000円引きです。</p>
+          <a href="koto-aircon-cleaning/">江東区での2台・3台の料金と見積もり</a>
+        </article>
+        <article class="area-guide">
+          <h3>中央区のエアコンクリーニング</h3>
+          <p>勝どき・月島・晴海などのマンションにも伺います。天井埋め込み式は小型1台20,900円、大型1台26,400円（税込）。機種がわからない場合もご相談ください。</p>
+          <a href="chuo-aircon-cleaning/">中央区のマンションでの機種確認と見積もり</a>
+        </article>
+      </div>
+    </div>
   </section>
 
   <section class="band">
@@ -467,7 +518,7 @@ footer{padding-block:44px 28px;font-size:.85rem;color:var(--ink-soft);background
 
   <section class="band" id="price">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow">Price</span><h2>料金のご案内</h2><p>表示はすべて税込です。最低出張料金は7,700円です。</p></div>
+      <div class="sec-head"><span class="eyebrow">Price</span><h2>エアコンクリーニングとハウスクリーニングの料金</h2><p>表示はすべて税込です。最低出張料金は7,700円です。</p></div>
       <div class="discount">
         <div class="disc-tag">複数台<br class="pc">割引</div>
         <p class="disc-main">2台目以降は<br class="sp"> 1台につき<strong><span class="disc-num">2,000</span>円引き</strong></p>
@@ -645,7 +696,7 @@ footer{padding-block:44px 28px;font-size:.85rem;color:var(--ink-soft);background
         <details><summary>作業中、家にいる必要はありますか？</summary><p>作業開始時と完了時の確認のため、ご在宅をお願いしています。作業中は普段どおりお過ごしください。</p></details>
         <details><summary>準備しておくことはありますか？</summary><p>エアコンの下に作業スペース（幅1.5mほど）を空けていただけると助かります。大きな家具の移動が必要な場合はご相談ください。</p></details>
         <details><summary>古いエアコンでもお願いできますか？</summary><p>はい、対応できます。製造から10年以上経つ機種は部品が劣化している場合があるため、事前に状態をご説明してから作業します。</p></details>
-        <details><summary>対応エリアはどこですか？</summary><p>東京都内全域と、千葉県の近郊エリアへお伺いしています。それ以外の地域も、お電話またはメールでご相談ください。</p></details>
+        <details><summary>対応エリアはどこですか？</summary><p>江戸川区を拠点に、江東区・中央区を含む東京都内全域と千葉県近郊へ伺います。訪問先の区市町村とエアコンの台数、希望日をLINE・電話・メールでお知らせください。</p></details>
       </div>
     </div>
   </section>
@@ -718,7 +769,7 @@ footer{padding-block:44px 28px;font-size:.85rem;color:var(--ink-soft);background
       </address>
     </div>
     <nav class="ft-nav" aria-label="フッターメニュー">
-      <a href="#reason">選ばれる理由</a><a href="#price">料金</a><a href="#greeting">代表プロフィール</a><a href="#flow">作業の流れ</a><a href="#faq">よくある質問</a><a href="#company">店舗情報</a><a href="privacy.html">プライバシーポリシー</a>
+      <a href="#area">対応エリア</a><a href="#reason">選ばれる理由</a><a href="#price">料金</a><a href="#greeting">代表プロフィール</a><a href="#flow">作業の流れ</a><a href="#faq">よくある質問</a><a href="#company">店舗情報</a><a href="privacy.html">プライバシーポリシー</a>
     </nav>
     <p class="ft-copy">© 2026 Clean Hearts</p>
   </div>
