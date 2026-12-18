@@ -1,0 +1,22 @@
+article .wrap { max-width: 780px }
+article .tint .wrap { padding-block: clamp(28px, 5vw, 54px) }
+article h1 { font-size: clamp(1.5rem, 4vw, 2.35rem); margin-bottom: .65em; word-break: keep-all }
+article h1 span { margin-top: .2em }
+article h2 { font-size: clamp(1.3rem, 3vw, 1.65rem) }
+article section { padding-block: clamp(28px, 4vw, 44px) }
+article section + section { border-top: 1px solid var(--rule) }
+article p + p, article p + a, article ul, article .box, article .box + p { margin-top: 1em }
+article p + a { display: inline-block }
+article strong { white-space: nowrap; background: linear-gradient(transparent 77%,var(--yellow) 77%) }
+article table { margin-block: 1.5em .7em; font-variant-numeric: tabular-nums }
+article caption { color: var(--blue); text-align: left; font-weight: 700; padding-bottom: .5em }
+article thead { background: var(--ice) }
+article td, article th { padding: .8em }
+article thead th:last-child { text-align: right; white-space: nowrap }
+article tbody th { font-weight: 500 }
+article td { color: var(--blue); font-size: 1.1em }
+@media (max-width: 480px) {
+  article td, article th { padding: .7em .35em }
+  article .actions > * { width: 100% }
+  article textarea { min-height: 12em }
+}
