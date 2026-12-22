@@ -109,7 +109,7 @@ gtag('config','G-PG9F8SWY12');
         </tbody>
       </table>
       <p class="note">表は税込で、2台以上は割引適用後の金額です。一般とお掃除機能付きが各1台なら、9,980円＋18,700円から2台目の2,000円を引き、本体洗浄は26,680円です。オプションは別料金です。設置状況などで作業内容が変わる場合は、作業前にご説明します。</p>
-      <a href="../#price">全機種とオプションの料金表を見る</a>
+      <a href="../#price">天井埋め込み式・大型・オプションの料金を見る</a>
       <p><a href="../column/aircon-cleaning-two-units/">エアコン2台の割引後の料金と見積もりのコツ</a></p>
       <p><a href="../column/aircon-filter-cleaning-type/#model-number">お掃除機能付きか迷ったら、室内機の型番を確認する</a></p>
     </div>
@@ -118,7 +118,9 @@ gtag('config','G-PG9F8SWY12');
         <label>一般 <select id="regular"><option value="0">0台</option><option value="1">1台</option><option value="2" selected>2台</option><option value="3">3台</option><option value="4">4台</option><option value="5">5台</option></select></label>
         <label>お掃除機能付き <select id="automatic"><option value="0" selected>0台</option><option value="1">1台</option><option value="2">2台</option><option value="3">3台</option><option value="4">4台</option><option value="5">5台</option></select></label>
         <output for="regular automatic">税込の目安 <b>17,960円</b></output>
-        <p class="note">本体の複数台割引を含みます。横幅1m以上の大型、埋め込み式、オプションは別料金です。</p>
+        <p class="note">壁掛け本体の洗浄料金です。2台目以降の割引を含みます。横幅1m以上の大型、埋め込み式、<a href="../#aircon-options">室外機洗浄などのオプション</a>は別料金です。</p>
+        <button type="button" id="use-counts" class="quote-action" aria-controls="message" hidden>選んだ台数で見積もりを相談する</button>
+        <p class="note">下の相談例に台数を反映します。LINEには自動送信されません。</p>
       </div>
   </section>
 
@@ -133,7 +135,7 @@ gtag('config','G-PG9F8SWY12');
         <h3>部屋ごとに機種をお知らせください</h3>
         <ul>
           <li>リビングと寝室など、部屋ごとに台数とお掃除機能の有無をお知らせください。異なるタイプでも複数台割引の対象です。</li>
-          <li>マンションで作業可能な時間が決まっている場合は、ご希望日とあわせてお伝えください。</li>
+          <li>タワーマンションなどで入館申請が必要な場合や、作業できる時間が決まっている場合は、希望日とあわせてお伝えください。</li>
         </ul>
       </div>
     </div>
@@ -144,6 +146,7 @@ gtag('config','G-PG9F8SWY12');
       <span class="kicker">ご予約の前に</span>
       <h2>複数台の洗浄と土日の空き状況</h2>
       <a href="../#flow">ご依頼から作業完了までの流れ</a>
+      <p><a href="../#spring-booking">3月・4月の引っ越し前に予約するには？</a></p>
     </div>
     <div>
       <details><summary>お掃除機能付きのエアコンも分解洗浄できますか？</summary><p>はい。お掃除ユニットを外して洗浄します。機能の有無が分からないときは、取扱説明書や本体に記載の型番をご相談時にお知らせください。</p></details>
@@ -161,8 +164,9 @@ gtag('config','G-PG9F8SWY12');
     </div>
     <div class="box">
       <h3><label for="message">LINEでのご相談例</label></h3>
-      <p class="note">町名や台数を書き換えてお使いください。コピー後、LINEに貼り付けて送信してください。</p>
-      <textarea id="message" rows="4" autocomplete="off">江東区豊洲です。リビングのお掃除機能付き1台と寝室の一般壁掛け1台をお願いしたいです。〇月〇日か〇日の空きと合計料金を教えてください。</textarea>
+      <p class="note">町名・台数・希望日を書き換えて、LINEにコピーしてください。外出予定や追加で洗浄したい室外機の台数もあればお書き添えください。</p>
+      <p id="quote-note" class="note" role="status"></p>
+      <textarea id="message" rows="5" autocomplete="off">江東区〇〇町です。一般の壁掛け2台の洗浄を希望しています。土日のうち、〇月〇日か〇日にお願いできますか？ 片付けまでの所要時間と税込総額を教えてください。</textarea>
       <div class="actions"><button class="secondary" type="button" id="copy" hidden>文章をコピー</button><a class="btn" href="https://lin.ee/NAgea9R" target="_blank" rel="noopener">LINEで見積もり相談</a></div>
       <p role="status" id="status"></p>
     </div>

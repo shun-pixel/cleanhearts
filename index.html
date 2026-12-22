@@ -321,6 +321,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .faq summary::after{content:"+";font-size:1.4rem;color:var(--aqua);text-align:right}
 .faq details[open] summary::after{content:"−"}
 .faq details p{padding:0 0 18px 38px;color:var(--ink-soft)}
+.faq .area-contacts{display:flex;flex-wrap:wrap;gap:8px 24px}
+.faq a,.note a{color:var(--aqua-deep);font-weight:700;text-underline-offset:.25em}
+@media(max-width:480px){.faq details{padding-inline:14px}.faq details p{padding-left:0}}
 
 /* column */
 #column{padding-block:clamp(40px,5vw,68px);border-bottom:1px solid var(--line)}
@@ -384,7 +387,7 @@ footer{padding-block:44px 28px;font-size:.85rem;color:var(--ink-soft);background
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HVACBusiness","@id":"https://cleanhearts.jp/#business","name":"クリーンハーツ","alternateName":"Clean Hearts","url":"https://cleanhearts.jp/","description":"東京都江戸川区を拠点に江東区・中央区を含む都内全域と千葉県近郊へ出張。エアコンの分解高圧洗浄とハウスクリーニングを承ります。","image":["https://cleanhearts.jp/ogp.jpg","https://cleanhearts.jp/ohara.jpg"],"telephone":"+81-80-3426-9909","email":"cleanhearts.3150@gmail.com","address":{"@type":"PostalAddress","postalCode":"132-0025","addressRegion":"東京都","addressLocality":"江戸川区","streetAddress":"松江4丁目6-14","addressCountry":"JP"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"20:00"}],"areaServed":[{"@type":"AdministrativeArea","name":"東京都江戸川区"},{"@type":"AdministrativeArea","name":"東京都江東区"},{"@type":"AdministrativeArea","name":"東京都中央区"},{"@type":"AdministrativeArea","name":"東京都"},"千葉県近郊"],"hasMap":"https://maps.google.com/?cid=3265727810237493858","priceRange":"¥9,980〜","currenciesAccepted":"JPY","founder":{"@type":"Person","name":"大原 真之介","jobTitle":"代表"},"foundingDate":"2020","hasOfferCatalog":{"@type":"OfferCatalog","name":"エアコンクリーニング・ハウスクリーニング料金","itemListElement":[{"@type":"Offer","price":"9980","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"壁掛けエアコンクリーニング（一般）"}},{"@type":"Offer","price":"18700","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"壁掛けエアコンクリーニング（お掃除機能付きなど）"}},{"@type":"Offer","price":"20900","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"天井埋め込み式エアコンクリーニング（小型）"}},{"@type":"Offer","price":"26400","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"天井埋め込み式エアコンクリーニング（大型）"}},{"@type":"Offer","price":"3300","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"室外機クリーニング"}},{"@type":"Offer","price":"2750","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"防カビ抗菌コート"}},{"@type":"Offer","price":"15400","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"浴室クリーニング"}},{"@type":"Offer","price":"15400","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"レンジフードクリーニング"}},{"@type":"Offer","price":"16500","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"キッチンクリーニング"}}]}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"どのくらいの頻度でクリーニングすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"ご家庭では1〜2年に1回が目安です。使用時間が長いお部屋やペットのいるご家庭では、年1回をおすすめしています。"}},{"@type":"Question","name":"作業中、家にいる必要はありますか？","acceptedAnswer":{"@type":"Answer","text":"作業開始時と完了時の確認のため、ご在宅をお願いしています。作業中は普段どおりお過ごしください。"}},{"@type":"Question","name":"準備しておくことはありますか？","acceptedAnswer":{"@type":"Answer","text":"エアコンの下に作業スペース（幅1.5mほど）を空けていただけると助かります。大きな家具の移動が必要な場合はご相談ください。"}},{"@type":"Question","name":"古いエアコンでもお願いできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対応できます。製造から10年以上経つ機種は部品が劣化している場合があるため、事前に状態をご説明してから作業します。"}},{"@type":"Question","name":"対応エリアはどこですか？","acceptedAnswer":{"@type":"Answer","text":"江戸川区を拠点に、江東区・中央区を含む東京都内全域と千葉県近郊へ伺います。訪問先の区市町村とエアコンの台数、希望日をLINE・電話・メールでお知らせください。"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"3月・4月の引っ越し前にエアコンクリーニングを予約するには？","acceptedAnswer":{"@type":"Answer","text":"鍵の受け取り日から入居日までの間で、作業の開始時と終了時に立ち会える候補日をお知らせください。マンションの場合は、作業できる時間帯や入館申請の有無を管理室に確認しておくと、日程を決めやすくなります。機種が分からない場合は、分かる範囲で台数と設置場所をお伝えください。"}},{"@type":"Question","name":"エアコンクリーニングの見積もりは、どこを比べるとよいですか？","acceptedAnswer":{"@type":"Answer","text":"同じ機種と台数で、洗浄する箇所、複数台割引の適用後の金額、オプションを含めた税込総額を確認しましょう。例えば、壁掛け2台でも、どちらも一般タイプなら本体洗浄は17,960円、うち1台がお掃除機能付きなら26,680円です。"}},{"@type":"Question","name":"どのくらいの頻度でクリーニングすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"ご家庭では1〜2年に1回が目安です。使用時間が長いお部屋やペットのいるご家庭では、年1回をおすすめしています。"}},{"@type":"Question","name":"作業中、家にいる必要はありますか？","acceptedAnswer":{"@type":"Answer","text":"作業開始時と完了時の確認のため、ご在宅をお願いしています。作業中は普段どおりお過ごしください。"}},{"@type":"Question","name":"準備しておくことはありますか？","acceptedAnswer":{"@type":"Answer","text":"エアコンの下に作業スペース（幅1.5mほど）を空けていただけると助かります。大きな家具の移動が必要な場合はご相談ください。"}},{"@type":"Question","name":"古いエアコンでもお願いできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対応できます。製造から10年以上経つ機種は部品が劣化している場合があるため、事前に状態をご説明してから作業します。"}},{"@type":"Question","name":"対応エリアはどこですか？","acceptedAnswer":{"@type":"Answer","text":"江戸川区を拠点に、江東区・中央区を含む東京都内全域と千葉県近郊へ伺います。訪問先の区市町村とエアコンの台数、希望日をLINE・電話・メールでお知らせください。"}}]}</script>
 </head>
 <body>
 
@@ -566,13 +569,13 @@ footer{padding-block:44px 28px;font-size:.85rem;color:var(--ink-soft);background
 <tr><td>床置き 大型置き型</td><td class="nt"></td><td>26,400円</td></tr>
 </tbody></table></div>
       <p class="note">※エアコン本体は、2台目以降は種別を問わず1台につき2,000円引きです。</p>
-      <h3 class="ptitle">エアコンオプション</h3>
+      <h3 class="ptitle" id="aircon-options">室外機洗浄と防カビ抗菌コートの料金</h3>
       <div class="opt"><table><thead><tr><th>オプション</th><th></th><th>税込価格</th></tr></thead><tbody>
 <tr><td>室外機</td><td class="nt"></td><td>3,300円</td></tr>
 <tr><td>室外機（大型）</td><td class="nt"></td><td>9,900円</td></tr>
 <tr><td>防カビ抗菌コート</td><td class="nt"></td><td>2,750円</td></tr>
 </tbody></table></div>
-      <p class="note">※オプションは2台目以降の割引対象外です。</p>
+      <p class="note">オプションは2台目以降の割引対象外です。一般の壁掛け1台（9,980円）に室外機洗浄（3,300円）を加えると、合計は税込13,280円です。大型の室外機は洗浄料金が異なります。大きさが分からない場合は、<a href="#contact">室外機を含めた見積もりをご相談ください</a>。</p>
       <h3 class="ptitle" id="house-cleaning">ハウスクリーニングの料金と作業範囲</h3>
       <p class="pintro">江戸川区・江東区・東京都中央区へ出張し、浴室・キッチン・レンジフード、洗面所・トイレ、窓などを清掃します。水回りのセットや、エアコンクリーニングとあわせたご依頼も承ります。</p>
       <p class="pintro">下の項目を開くと、作業内容と税込料金をご確認いただけます。空室清掃は、物件の間取り・清掃したい箇所・ご希望日を添えて<a href="#contact">お見積もりをご相談ください</a>。</p>
@@ -692,7 +695,7 @@ footer{padding-block:44px 28px;font-size:.85rem;color:var(--ink-soft);background
     <div class="wrap">
       <div class="sec-head"><span class="eyebrow">Flow</span><h2>ご依頼から作業完了まで</h2></div>
       <ol class="steps">
-        <li><h3>お電話・メールでご相談</h3><p>エアコンの台数・タイプ・ご希望日をお知らせください。お電話は8時〜20時、メール（cleanhearts.3150@gmail.com）は24時間受け付けています。</p></li>
+        <li><h3>LINE・電話・メールでご相談</h3><p>お住まいの地域、エアコンの台数・タイプ、ご希望日をお知らせください。お電話は8時〜20時、メール（cleanhearts.3150@gmail.com）は24時間受け付けています。</p></li>
         <li><h3>日程の確定</h3><p>お見積り金額と訪問日時を決めます。火曜日は定休日です。</p></li>
         <li><h3>訪問・動作確認</h3><p>作業前に運転状態を確認し、作業内容と料金をご説明します。</p></li>
         <li><h3>分解・洗浄</h3><p>養生をしてからカバーを外し、内部を高圧洗浄します。</p></li>
@@ -705,6 +708,16 @@ footer{padding-block:44px 28px;font-size:.85rem;color:var(--ink-soft);background
     <div class="wrap">
       <div class="sec-head"><span class="eyebrow">FAQ</span><h2>よくある質問</h2></div>
       <div class="faq">
+        <details id="spring-booking" open>
+          <summary>3月・4月の引っ越し前にエアコンクリーニングを予約するには？</summary>
+          <p>鍵の受け取り日から入居日までの間で、作業の開始時と終了時に立ち会える候補日をお知らせください。マンションの場合は、作業できる時間帯や入館申請の有無を管理室に確認しておくと、日程を決めやすくなります。機種が分からない場合は、分かる範囲で台数と設置場所をお伝えください。</p>
+          <p class="area-contacts"><a href="koto-aircon-cleaning/#contact">江東区の空き日を相談する</a><a href="chuo-aircon-cleaning/#contact">中央区の空き日を相談する</a></p>
+        </details>
+        <details id="estimate-check">
+          <summary>エアコンクリーニングの見積もりは、どこを比べるとよいですか？</summary>
+          <p>同じ機種と台数で、洗浄する箇所、複数台割引の適用後の金額、オプションを含めた税込総額を確認しましょう。例えば、壁掛け2台でも、どちらも一般タイプなら本体洗浄は17,960円、うち1台がお掃除機能付きなら26,680円です。</p>
+          <p class="area-contacts"><a href="#reason">洗浄する箇所を見る</a><a href="column/aircon-cleaning-two-units/">機種別に2台分の料金を比べる</a></p>
+        </details>
         <details><summary>どのくらいの頻度でクリーニングすればいいですか？</summary><p>ご家庭では1〜2年に1回が目安です。使用時間が長いお部屋やペットのいるご家庭では、年1回をおすすめしています。</p></details>
         <details><summary>作業中、家にいる必要はありますか？</summary><p>作業開始時と完了時の確認のため、ご在宅をお願いしています。作業中は普段どおりお過ごしください。</p></details>
         <details><summary>準備しておくことはありますか？</summary><p>エアコンの下に作業スペース（幅1.5mほど）を空けていただけると助かります。大きな家具の移動が必要な場合はご相談ください。</p></details>
